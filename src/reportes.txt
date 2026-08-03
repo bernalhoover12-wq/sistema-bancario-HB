@@ -1,0 +1,54 @@
+Reportes Bancarios
+
+Resumen financiero
+Total de depósitos: 12000000
+Total de retiros: 6500000
+Total de transferencias: 8750000
+Saldo consolidado: 3650000
+Observaciones finales: Los movimientos del mes muestran estabilidad en los saldos y un crecimiento moderado en transferencias.
+Firma del administrador: Daniela Ramírez
+
+Reporte 1
+Reporte de clientes registrados: 25
+Reporte de cuentas activas: 18
+Reporte de cuentas inactivas: 7
+Reporte de transferencias realizadas: 42
+Total de transacciones: 42
+Fecha de generación del reporte: 05/08/2026
+Nombre del responsable del reporte: Carolina López
+
+Reporte 2
+Reporte de clientes registrados: 31
+Reporte de cuentas activas: 22
+Reporte de cuentas inactivas: 9
+Reporte de transferencias realizadas: 58
+Total de transacciones: 58
+Fecha de generación del reporte: 06/08/2026
+Nombre del responsable del reporte: Miguel Torres
+
+Reporte 3
+Reporte de clientes registrados: 28
+Reporte de cuentas activas: 20
+Reporte de cuentas inactivas: 8
+Reporte de transferencias realizadas: 49
+Total de transacciones: 49
+Fecha de generación del reporte: 07/08/2026
+Nombre del responsable del reporte: Laura Díaz
+
+Reporte 4
+Reporte de clientes registrados: 35
+Reporte de cuentas activas: 24
+Reporte de cuentas inactivas: 11
+Reporte de transferencias realizadas: 63
+Total de transacciones: 63
+Fecha de generación del reporte: 08/08/2026
+Nombre del responsable del reporte: Jorge Medina
+
+Reporte 5
+Reporte de clientes registrados: 40
+Reporte de cuentas activas: 27
+Reporte de cuentas inactivas: 13
+Reporte de transferencias realizadas: 71
+Total de transacciones: 71
+Fecha de generación del reporte: 09/08/2026
+Nombre del responsable del reporte: Esteban Cruz

@@ -1,0 +1,43 @@
+Registro de Clientes
+
+Formulario de Registro
+Nombre: ____________________
+Documento: ____________________
+Teléfono: ____________________
+Correo: ____________________
+Dirección: ____________________
+Fecha de Nacimiento: ____________________
+
+Clientes de Ejemplo
+
+Cliente 1:
+Nombre: Ana Martínez
+Documento: 1012345678
+Teléfono: 3001234567
+Correo: ana.martinez@email.com
+Dirección: Carrera 10 # 20-30
+Fecha de Nacimiento: 15/03/1990
+
+Cliente 2:
+Nombre: Luis Pérez
+Documento: 1098765432
+Teléfono: 3107654321
+Correo: luis.perez@email.com
+Dirección: Calle 50 # 10-15
+Fecha de Nacimiento: 22/07/1988
+
+Cliente 3:
+Nombre: Sofia Gómez
+Documento: 1122334455
+Teléfono: 3209876543
+Correo: sofia.gomez@email.com
+Dirección: Avenida 1 # 5-40
+Fecha de Nacimiento: 05/11/1995
+
+Cliente 4:
+Nombre: Mateo Ruiz
+Documento: 1188776655
+Teléfono: 3112233445
+Correo: mateo.ruiz@email.com
+Dirección: Transversal 8 # 12-98
+Fecha de Nacimiento: 30/01/1992

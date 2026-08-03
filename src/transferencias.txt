@@ -1,0 +1,81 @@
+Registro de Transferencias Bancarias
+
+Transferencia 1
+Número de transferencia: 1001
+Cuenta origen: 1001234567
+Cuenta destino: 1007654321
+Nombre del titular: Ana Martínez
+Valor transferido: 500000
+Fecha: 01/08/2026
+Hora: 09:15
+Tipo de transferencia: Interna
+Banco destino: Banco Central
+Concepto: Pago de servicios
+Comisión aplicada: 2500
+Moneda: COP
+Estado de la transferencia: Exitosa
+Observaciones: Transferencia procesada sin incidencias.
+
+Transferencia 2
+Número de transferencia: 1002
+Cuenta origen: 1007654321
+Cuenta destino: 1005556678
+Nombre del titular: Luis Pérez
+Valor transferido: 250000
+Fecha: 02/08/2026
+Hora: 14:40
+Tipo de transferencia: Interbancaria
+Banco destino: Banco Norte
+Concepto: Pago de alquiler
+Comisión aplicada: 4500
+Moneda: COP
+Estado de la transferencia: Pendiente
+Observaciones: Esperando confirmación del banco destino.
+
+Transferencia 3
+Número de transferencia: 1003
+Cuenta origen: 1005556678
+Cuenta destino: 1008899001
+Nombre del titular: Sofia Gómez
+Valor transferido: 800000
+Fecha: 03/08/2026
+Hora: 08:05
+Tipo de transferencia: Interna
+Banco destino: Banco Central
+Concepto: Transferencia de ahorros
+Comisión aplicada: 0
+Moneda: COP
+Estado de la transferencia: Exitosa
+Observaciones: Sin costo por promoción vigente.
+
+Transferencia 4
+Número de transferencia: 1004
+Cuenta origen: 1008899001
+Cuenta destino: 1003344556
+Nombre del titular: Mateo Ruiz
+Valor transferido: 300
+Fecha: 03/08/2026
+Hora: 18:20
+Tipo de transferencia: Interbancaria
+Banco destino: Banco Sur
+Concepto: Pago internacional
+Comisión aplicada: 12000
+Moneda: USD
+Estado de la transferencia: Rechazada
+Observaciones: Se requirió verificación adicional de datos.
+
+Transferencia 5
+Número de transferencia: 1005
+Cuenta origen: 1003344556
+Cuenta destino: 1001234567
+Nombre del titular: Camila Torres
+Valor transferido: 150000
+Fecha: 04/08/2026
+Hora: 11:50
+Tipo de transferencia: Interna
+Banco destino: Banco Central
+Concepto: Abono a cuenta
+Comisión aplicada: 1500
+Moneda: COP
+Estado de la transferencia: Pendiente
+Observaciones: Transferencia en espera de revisión.

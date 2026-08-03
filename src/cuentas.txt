@@ -1,0 +1,56 @@
+Gestión de Cuentas Bancarias
+
+Cuenta 1
+Número de cuenta: 1001234567
+Tipo de cuenta: Ahorros
+Nombre del titular: Ana Martínez
+Saldo inicial: 1500000
+Moneda: COP
+Fecha de apertura: 10/01/2020
+Límite diario de retiro: 1000000
+Estado de la cuenta: Activa
+Observaciones: Cliente preferente con movimientos mensuales altos.
+
+Cuenta 2
+Número de cuenta: 1007654321
+Tipo de cuenta: Corriente
+Nombre del titular: Luis Pérez
+Saldo inicial: 2800000
+Moneda: COP
+Fecha de apertura: 22/06/2021
+Límite diario de retiro: 800000
+Estado de la cuenta: Activa
+Observaciones: Cuenta para pagos empresariales y transferencias.
+
+Cuenta 3
+Número de cuenta: 1005556678
+Tipo de cuenta: Ahorros
+Nombre del titular: Sofia Gómez
+Saldo inicial: 900000
+Moneda: USD
+Fecha de apertura: 05/09/2022
+Límite diario de retiro: 300
+Estado de la cuenta: Inactiva
+Observaciones: Cuenta temporal pendiente de activación.
+
+Cuenta 4
+Número de cuenta: 1008899001
+Tipo de cuenta: Corriente
+Nombre del titular: Mateo Ruiz
+Saldo inicial: 4200000
+Moneda: COP
+Fecha de apertura: 14/12/2023
+Límite diario de retiro: 1500000
+Estado de la cuenta: Activa
+Observaciones: Cuenta vinculada a tarjeta débito y servicios digitales.
+
+Cuenta 5
+Número de cuenta: 1003344556
+Tipo de cuenta: Ahorros
+Nombre del titular: Camila Torres
+Saldo inicial: 700000
+Moneda: USD
+Fecha de apertura: 18/03/2024
+Límite diario de retiro: 250
+Estado de la cuenta: Inactiva
+Observaciones: Cuenta en revisión por actualización de datos.
